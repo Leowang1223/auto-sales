@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\Users\\wls09\\Desktop\\sales agent\" /s /b)",
+      "Bash(npm init:*)",
+      "Bash(npx @nestjs/cli new backend --package-manager npm --skip-git)",
+      "Bash(npm install:*)",
+      "Bash(npx prisma init)",
+      "Bash(npx prisma generate)",
+      "Bash(npx nest:*)",
+      "Bash(npm run build:*)",
+      "Bash(del prisma.config.ts)",
+      "Bash(npm run start:dev:*)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(dir:*)",
+      "Bash(del \"c:\\Users\\wls09\\Desktop\\sales agent\\frontend\\package.json\")",
+      "Bash(pkill:*)",
+      "Bash(npm run dev:*)",
+      "Bash(netstat:*)",
+      "Bash(xargs:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(curl:*)",
+      "Bash(npx prisma migrate:*)",
+      "Bash(npx prisma db push:*)",
+      "Bash(npx prisma dev:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

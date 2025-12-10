@@ -1,0 +1,13 @@
+{
+  "name": "sales-agent",
+  "version": "1.0.0",
+  "description": "An intelligent sales automation system that handles lead generation, email campaigns, WhatsApp conversations, and AI-powered customer interactions. The system automates outbound sales processes while allowing human agents to take over conversations when needed.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
